@@ -600,7 +600,7 @@
       </h1>
 
       <p class="hero-subtitle">
-        An Arduino-based aerospace-inspired stabilization platform using an
+        An Arduino-based  stabilization platform using an
         <span class="highlight">MPU-6050 IMU</span> and an
         <span class="highlight">SG90 servo motor</span>
         to maintain orientation while the base is tilted.
@@ -628,7 +628,7 @@
         <p>
           This project explores the design and development of a
           <span class="highlight">single-axis gimbal stabilizer</span>.
-          The goal is to create a compact physical platform that senses
+          My goal is to create a compact physical platform that senses
           angular motion and automatically commands corrective servo motion.
         </p>
 
@@ -720,8 +720,8 @@
             <ul>
               <li>Cardboard platform</li>
               <li>Cardboard base support</li>
-              <li>Adhesive / tape / glue</li>
-              <li>Servo horn and screws</li>
+              <li>tape</li>
+              <li>Servo horns</li>
             </ul>
 
           </div>
@@ -1337,25 +1337,18 @@ void loop() {
         <div class="checkin-block">
 
           <h3 class="highlight">
-            Preliminary Testing &amp; Design Changes
+            Testing &amp; Design Changes
           </h3>
 
           <p>
             I was able to integrate the sensor and actuator and get the
             servo responding to changes in the measured base orientation.
-            I encountered difficulties when attempting to power the system
-            using a 9V battery. Servo current demand and the limitations
-            of the power supply are potential causes that need to be
-            considered before finalizing the electrical design.
           </p>
 
           <p>
-            I also tested a different feedback algorithm, but the system
-            did not operate as intended. I returned to the working
-            direct-compensation algorithm so that I could maintain a
-            functional prototype while continuing development.
-            Stabilization accuracy, maximum usable tilt and response
-            time have not yet been quantified.
+            I tried testing a different feedback system for better accurancy
+            but it wasn't working well or at all really so I reverted back to
+            the previous code.
           </p>
 
         </div>
@@ -1367,8 +1360,8 @@ void loop() {
           <p>
             My scheduled goals for Check-in 2 have been mostly completed.
             I have constructed the physical gimbal assembly, integrated
-            the sensor and actuator, and achieved preliminary corrective
-            motion. The intended proportional feedback controller has not
+            the sensor and actuator, and achieved a suitable motion. 
+            The intended proportional feedback controller has not
             yet been successfully implemented.
           </p>
 
