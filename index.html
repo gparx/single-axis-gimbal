@@ -1476,10 +1476,11 @@ void loop() {
 
               <p>
                 I decided not to incorporate a portable external power
-                supply. The available 9V battery did not provide reliable
-                operation, and I did not have the necessary components
-                for a suitable regulated power supply. Therefore, the
-                final prototype remains USB-powered.
+                supply. The 9V battery I had was not enough to power the
+                servo. For this iteration it will remain powered through an
+                outlet or PC. In a future iteration I could keep the 9V
+                powering the Arduino and add a seperate power source to power the servo,
+                but I do not have an extra 9V battery at this time.
               </p>
 
             </div>
@@ -1503,17 +1504,10 @@ void loop() {
               <h3>Sensor Filtering</h3>
 
               <p>
-                Additional filtering was not necessary for this proof
-                of concept under slow, manually applied disturbances.
-                The accelerometer provides an adequate gravity-based
-                orientation estimate under approximately static
-                conditions.
-              </p>
-
-              <p>
-                More demanding applications involving rapid motion,
-                vibration, or linear acceleration could benefit from
-                complementary filtering and sensor fusion.
+                I didn't add any filtering to the setup because 
+                there were not any substaintial disturbances that
+                warranted the need for them. For something more complex, you
+                would definitely want to add some (i.e, vibrational control)
               </p>
 
             </div>
@@ -1623,10 +1617,6 @@ void loop() {
                 and mechanical loading.
               </p>
 
-              <p>
-                Although the response was evaluated visually, the exact
-                settling time was not quantitatively measured.
-              </p>
 
             </div>
 
